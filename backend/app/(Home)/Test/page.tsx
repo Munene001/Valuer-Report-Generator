@@ -119,7 +119,7 @@ export default function MapScreenshot() {
       window.initMap = initMap;
       const script = document.createElement("script");
       script.src =
-        "https://maps.googleapis.com/maps/api/js?key=AIzaSyDhuSM_eAYWGqXIr18A7V_iXI4xbv6UXx8&callback=initMap&libraries=places,marker";
+        "https://maps.googleapis.com/maps/api/js?key=&callback=initMap&libraries=places,marker";
       script.async = true;
       script.defer = true;
       document.head.appendChild(script);
