@@ -1,11 +1,6 @@
 @import "tailwindcss";
 
-:root {
-  --color-primaryText: #222222;       
-  --color-secondaryText: #444444;     
-  --color-magenta: #C000A0;
-  --color-magentaDark: #990075; 
-}
+
 
 @theme inline {
   
@@ -13,6 +8,21 @@
   --color-secondaryText: #444444;
   --color-magenta: #C000A0;
   --color-magentaDark: #990075; 
+
+  /* Define the animation */
+  --animate-glide-in: glide-in 2s ease-out forwards;
+  
+  /* Define keyframes */
+  @keyframes glide-in {
+    0% {
+      transform: translateX(100%);
+      opacity: 0;
+    }
+    100% {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
   
   
 }
