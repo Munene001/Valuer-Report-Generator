@@ -14,6 +14,7 @@ const config: Config = {
         magenta: 'var(--color-magenta)',
         magentaDark: 'var(--color-magentaDark)'
       },
+      
     },
   },
   plugins: [],
