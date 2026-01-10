@@ -12,7 +12,7 @@ export default function Home() {
           <div className="text-[22px] w-fit p-2 bg-gray-900/10 border border-white rounded-3xl  mb-2">
             Save hours of Manual work
           </div>
-          <div className="text-[65px] leading-[65px]  font-[Poppins] text-primaryText mb-5">
+          <div className="md:text-[65px] text-[55px] leading-[65px]  font-[Poppins] text-primaryText mb-5">
             Generate Proffesional Property Reports in minutes
           </div>
           <div className="text-[20px] leading-[30px mb-6">
@@ -27,24 +27,25 @@ export default function Home() {
             <span>Start FreeTrial</span> <MoveRight color="white" size={22} />
           </Button>
         </div>
-        <div className="flex flex-row justify-center gap-4">
+        <div className="md:flex md:flex-row hidden justify-center gap-4">
           <img
             src="/assets/Home/s-left.webp"
             alt="sample app"
-            className=" h-[70vh] animate-glide-in"
+            className=" md:h-[70vh] h-[20vh] animate-glide-in"
           />
         </div>
       </div>
-      <div className=" bg-gray-100 py-8 rounded-3xl px-4">
-        <div className="text-primaryText bg-gray-100 text-[60px] text-center font-[500] font-[Poppins]">
-          HOW IT WORKS
+      <div className=" bg-magenta py-8 rounded-3xl md:px-8 px-4 text-center">
+        <div className=" bg-gradient-to-r from-magenta to-magentaDark text-black px-6 py-2 rounded-full text-sm font-semibold mb-4 tracking-wide">
+          SIMPLE 4-STEP PROCESS
         </div>
-        <div className="text-secondaryText text-[20px] text-center max-w-3xl mx-auto mb-4 ">
-          No more switching between maps, cameras, notes, and Word docs. One
-          workflow from field to final report.
-        </div>
-        <Phase1/>
-        <Phase2/>
+        <h2 className="text-4xl md:text-5xl font-bold text-white mb-15 font-[Poppins]">
+          From Site Visit to Professional Report in One Seamless Workflow
+        </h2>
+        
+
+        <Phase1 />
+        <Phase2 />
       </div>
     </div>
   );
